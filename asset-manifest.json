@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/business-network-landing/static/css/main.4ad9734a.css",
+    "main.js": "/business-network-landing/static/js/main.51c1b7f6.js",
+    "index.html": "/business-network-landing/index.html",
+    "main.4ad9734a.css.map": "/business-network-landing/static/css/main.4ad9734a.css.map",
+    "main.51c1b7f6.js.map": "/business-network-landing/static/js/main.51c1b7f6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4ad9734a.css",
+    "static/js/main.51c1b7f6.js"
+  ]
+}
